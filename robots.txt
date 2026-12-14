@@ -1,6 +1,7 @@
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
-Disallow: /private/   # si tienes contenido privado
-# No bloquear css ni images
 
 Sitemap: https://almadejade.co/sitemap.xml
